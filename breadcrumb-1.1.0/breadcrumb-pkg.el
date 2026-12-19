@@ -1,0 +1,2 @@
+;; Generated package description from breadcrumb.el  -*- mode: lisp-data; no-byte-compile: t; lexical-binding:t -*-
+(define-package "breadcrumb" "1.1.0" "project and imenu-based breadcrumb paths" '((emacs "28.1") (project "0.9.8")) :commit "f636f2643a2492f350d7c3624b8e6b9ed9bd2a7f" :url "https://elpa.gnu.org/packages/breadcrumb.html" :authors '(("João Távora" . "joaotavora@gmail.com")) :maintainer '("João Távora" . "joaotavora@gmail.com"))

@@ -1,0 +1,18 @@
+; -*- mode: emacs-lisp; lexical-binding: t -*-
+
+;; Install eldev: https://emacs-eldev.github.io/eldev/#installation
+
+;; Uncomment some calls below as needed for your project.
+(eldev-use-package-archive 'gnu-elpa)
+;; (eldev-use-package-archive 'nongnu-elpa)
+;; (eldev-use-package-archive 'melpa)
+
+(eldev-use-plugin 'autoloads)
+(eldev-use-plugin 'maintainer)          ; for `eldev update-copyright'
+(eldev-use-plugin 'undercover)          ; for test coverage
+
+;; Use 'M-x coverage-mode' to see test coverage in 'vc-jj.el'.  Run
+;; the following shell command to generate the
+;; 'coverage/.resultset.json' file used by 'coverage-mode' to
+;; highlight lines:
+;;   eldev test --undercover simplecov,dontsend

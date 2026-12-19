@@ -1,0 +1,2 @@
+;; Generated package description from refactor.el  -*- no-byte-compile: t; lexical-binding:t -*-
+(define-package "refactor" "0.1.2" "Language-agnostic refactoring interface" '((emacs "26.3") (eldoc "1.14.0")) :commit "0057f199b8adb0d7c842e815315ab4017d877636" :url "https://elpa.gnu.org/packages/refactor.html" :authors '(("João Távora" . "joaotavora@gmail.com")) :maintainer '("João Távora" . "joaotavora@gmail.com") :keywords '("convenience" "languages"))

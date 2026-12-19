@@ -1,0 +1,2 @@
+;; Generated package description from eglot.el  -*- no-byte-compile: t; lexical-binding:t -*-
+(define-package "eglot" "1.27" "The Emacs Client for LSP servers" '((emacs "26.3") (eldoc "1.16.0") (external-completion "0.1") (flymake "1.4.8") (jsonrpc "1.0.31") (project "0.11.2") (refactor "0.1.2") (seq "2.23") (xref "1.8.0")) :commit "78e8b9ccfe369079b1814985a44440f30845c647" :authors '(("João Távora" . "joaotavora@gmail.com")) :maintainer '("João Távora" . "joaotavora@gmail.com") :keywords '("convenience" "languages") :url "https://github.com/joaotavora/eglot")
